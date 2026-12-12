@@ -5,6 +5,9 @@
     background-repeat: no-repeat; /* Evita ripetizioni */
     background-position: 20%;
     background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
 }
 
 .hero-text-container {
@@ -29,7 +32,7 @@
 
 .hero-section-bars {
     margin-right: 62px;
-    font-size: clamp(1.875rem, 7vw, 5rem);
+    font-size: 30px;
     position: relative;
     top: -15px;
     font-weight: 200;
@@ -166,6 +169,9 @@ Tablet e alcune versioni di dispositivi con schermo più grande, come i tablet d
 Desktop (large screens) – da 1024px in su:
 Questo punto di interruzione è per dispositivi desktop e laptop con schermi di dimensioni più grandi. */
 @media (max-width: 600px) {
+    .hero-section-bars {
+        top: -25px;
+    }
     .section-4-bars-container {
         bottom: -30px;
         left: 130px;
@@ -195,6 +201,7 @@ Questo punto di interruzione è per dispositivi desktop e laptop con schermi di 
     }
 
     .hero-section-bars {
+        font-size: 3rem;
         font-weight: 400;
         position: relative;
         top: -40px;
@@ -247,7 +254,7 @@ Questo punto di interruzione è per dispositivi desktop e laptop con schermi di 
     .hero-section-bars {
         font-weight: 400;
         position: relative;
-        top: -60px;
+        top: -40px;
         right: 10vw;
     }
 
