@@ -1,7 +1,12 @@
 nav {
     display: flex;
     justify-content: space-between;
+    align-items: center;
     height: 31px;
+}
+
+.desktop-nav-links {
+    display: none;
 }
 
 nav ul {
@@ -92,5 +97,47 @@ a {
 @media (min-width: 1024px) {
     nav {
         height: 90px;
+        padding: 0 3rem;
+    }
+
+    .logo {
+        font-size: 1.8rem;
+        margin-left: 0;
+    }
+
+    .hamburger-icon-container {
+        display: none;
+    }
+
+    .desktop-nav-links {
+        display: flex;
+        align-items: center;
+        gap: 2.5rem;
+    }
+
+    .desktop-nav-link {
+        font-size: 0.8rem;
+        font-weight: 300;
+        color: rgb(60, 60, 60);
+        letter-spacing: 0.1em;
+        text-transform: uppercase;
+        cursor: pointer;
+        position: relative;
+        padding-bottom: 2px;
+    }
+
+    .desktop-nav-link::after {
+        content: '';
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        width: 0;
+        height: 1px;
+        background-color: rgb(60, 60, 60);
+        transition: width 0.25s ease;
+    }
+
+    .desktop-nav-link:hover::after {
+        width: 100%;
     }
 }
