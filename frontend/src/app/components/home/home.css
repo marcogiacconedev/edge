@@ -118,22 +118,31 @@
     font-size: 20px;
 }
 
-.section-4-image {
+.section-4-image-container {
+    position: relative;
+    display: block;
+    width: fit-content;
     margin-left: 20px;
 }
 
+.section-4-image {
+    display: block;
+}
+
 .section-4-bars-container {
+    position: absolute;
+    bottom: -60px;
+    left: 40px;
+    width: 100%;
     display: flex;
     flex-direction: row-reverse;
-    height: 100px;
 }
 
 .section-4-bars {
     font-size: 30px;
-    position: relative;
     font-weight: 200;
     margin-right: 120px;
-    top: -25px;
+    padding-bottom: 10px;
 }
 
 .section-4-text-container {
@@ -152,6 +161,12 @@ Tablet (medium screens) – tra 600px e 1024px:
 Tablet e alcune versioni di dispositivi con schermo più grande, come i tablet da 7" o 8" e alcuni smartphone con schermi più larghi.
 Desktop (large screens) – da 1024px in su:
 Questo punto di interruzione è per dispositivi desktop e laptop con schermi di dimensioni più grandi. */
+@media (max-width: 600px) {
+    .section-4-bars-container {
+        bottom: -30px;
+        left: 130px;
+    }
+}
 
 @media (min-width: 600px) {
     body {
@@ -208,8 +223,13 @@ Questo punto di interruzione è per dispositivi desktop e laptop con schermi di 
         width: 60vw;
     }
 
-    .section-4-image {
+    .section-4-image-container {
         margin-left: 5rem;
+    }
+
+    .section-4-bars-container {
+        bottom: -32px;
+        left: 130px;
     }
 }
 
@@ -309,17 +329,24 @@ Questo punto di interruzione è per dispositivi desktop e laptop con schermi di 
         margin-right: 2rem;
     }
 
-    .section-4-image {
-        height: 800px;
+    .section-4-image-container {
         margin-left: 28rem;
     }
 
+    .section-4-image {
+        height: 800px;
+    }
+
+    .section-4-bars-container {
+        bottom: -3.7rem;
+        left: 40px;
+    }
+
     .section-4-bars {
-        position: relative;
         font-size: 4rem;
         font-weight: 400;
-        right: 40.2vw;
-        top: -3.7rem;
+        margin-right: 10px;
+        padding-bottom: 1rem;
     }
 
     .section-4-text {
